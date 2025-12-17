@@ -1,0 +1,287 @@
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    background: url(../assets/BakgrunnsImage.jpg) no-repeat center center fixed;
+    /* Center the image */
+}
+
+
+
+.site-header {
+    background-color: #466946;
+    color: #ffffff;
+    padding: 18px 20px;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #476b47;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.site-title {
+    margin-top: 2vh;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-menu a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.nav-menu a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+    }
+
+    .nav-menu {
+
+        margin-top: 10px;
+    }
+}
+
+
+#Ulv {
+    display: flex;
+    margin-left: -80vw;
+    width: 4.5vw;
+    margin-right: -1vh;
+    margin-top: 1vh;
+}
+
+
+
+#Over18 {
+    color: #fff;
+}
+
+
+
+.site-header {
+    background-color: #466946;
+    color: #fff;
+    padding: 0.8vw 0.5vw;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    /* Subtle border for depth */
+}
+
+
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #227040;
+    padding: 20px;
+    border-radius: 2vw;
+    margin-left: 30vw;
+    margin-right: 30vw;
+}
+
+.title {
+    font-size: 1.5vw;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+}
+
+.subtitle {
+    font-size: 1vw;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(255, 255, 255);
+    margin-top: 5px;
+}
+
+
+.tellertittel {
+    margin-top: 19vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+
+.maincaption {
+    display: flex;
+    justify-content: center;
+    text-decoration: overline;
+    font-size: 1.5vw;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+    margin-top: 20px;
+}
+
+
+
+.removelabel {
+    visibility: hidden;
+  pointer-events: none;
+}
+
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3fff6;
+    height: 100vh;
+}
+
+
+.container {
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-left: 37vw;
+    z-index: 10;
+    width: 25vw;
+}
+
+.contact-form {
+    background-color: #3f503d;
+    padding: 7vh;
+    border-radius: 1vw;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.contact-form .heading {
+    font-size: 2vw;
+    color: white;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 2vh;
+}
+
+.contact-form label {
+    color: white;
+    font-size: 1vw;
+    display: block;
+    margin-top: 1vh;
+}
+
+.contact-form input {
+    width: 100%;
+    padding: 1vh;
+    border: none;
+    border-radius: 5px;
+    margin-top: 1vh;
+}
+
+.contact-form button {
+    background-color: #055605;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 1vh;
+    font-size: 1.2vw;
+    cursor: pointer;
+    margin-top: 1vh;
+    width: 80%;
+}
+
+.contact-form button:hover {
+    background-color: #004d00;
+}
+
+.message-box {
+    font-weight: bold;
+    font-size: 1.2vw;
+    text-align: center;
+    padding: 1vh;
+    background-color: rgba(255, 0, 0, 0.2);
+    border-radius: 10px;
+    color: white;
+    margin-top: 2vh;
+    display: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.site-footer {
+    bottom: 0;
+    background-color: #f5f5f5;
+    /* Light background */
+    color: #333;
+    text-align: center;
+    padding: 2vw 10px;
+    font-size: 14px;
+    border-top: 2px solid #006400;
+    margin-top: 9vw;
+}
+
+.footer-content {
+    margin-top: 300px;
+    display: flex;
+    position: sticky;
+    bottom: 0;
+    max-width: auto;
+    margin: 0 auto;
+}
+
+.footer-links {
+    margin: 10px 0;
+}
+
+.footer-links a {
+    color: #227040;
+    /* Blue links for consistency */
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.disclaimer {
+    font-size: 12px;
+    color: #666;
+}
+

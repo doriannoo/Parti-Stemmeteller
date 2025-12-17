@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erikstad Stemmeteller </title>
+    <link rel="icon" href="../assets/ErikstadKommuneLogo.png">
+    <link rel="stylesheet" href="../css/Login.css">
+    <link rel="stylesheet" href="../js/Resultater.js">
+
+
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="header-container">
+            <h1 class="site-title">KOMMUNEVALG 2025 <br> Erikstad Kommune</h1>
+            <img id="Ulv" src="../assets/ErikstadKommuneLogo.png" alt="Logo" class="logo">
+            <nav class="nav-menu">
+                <a href="../html/Login.html">Hjemmeside</a>
+                <a href="../html/Resultater.html">Resultater</a>
+                <a href="../html/Partier.html">Partier</a>
+            </nav>
+        </div>
+    </header>
+
+
+
+    <div>
+        <h2 class="tellertittel">Verifisering</h2>
+        <h2 class="maincaption">Stemmeteller for Erikstad kommune. Her kan du se resultater fra kommunevalget 2025.</h2>
+    </div>
+
+
+    <br> <br>
+
+
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrering</title>
+    <link rel="stylesheet" href="../css/Login.css">
+    </head>
+
+    <body>
+
+        <div class="container">
+            <div class="contact-form">
+                <span class="heading">Registrer deg for å stemme</span>
+                <p id="Over18">Du må være over 18 for å stemme</p>
+                <br>
+                <form id="register-form">
+                    <label for="name">Navn:</label>
+                    <input type="text" id="name" required>
+
+                    <label for="email">E-post:</label>
+                    <input type="email" id="email" required>
+
+                    <label for="id-number">Personnummer (11 siffer):</label>
+
+
+                    <p id="message" class="message-box"></p>
+                    <input type="text" id="idNumber" maxlength="11" placeholder="" required>
+
+                    <input class="removelabel" type="text" id="id-number" pattern="\d{11}" required>
+                    <button onclick="login()">Logg inn</button>
+
+                </form>
+            </div>
+        </div>
+
+        <script src="../js/Login.js"></script>
+
+
+
+    </body>
+
+
+
+
+
+
+
+
+    <footer class="site-footer">
+        <p>© 2025 Erikstad Kommune | All Rights Reserved</p>
+        <nav class="footer-links">
+            <a href="https://www.norden.org/en/info-norden/right-vote-norway">Privacy Policy</a>
+            <a href="https://www.regjeringen.no/en/contact/id224637/">Contact</a>
+            <a href="https://www.valg.no/en/elections2/elections-in-norway/">Election Info</a>
+        </nav>
+        <p class="disclaimer">Valgresultatene oppdateres live og hentet fra offisielle data.</p>
+    </footer>
+
+</html>

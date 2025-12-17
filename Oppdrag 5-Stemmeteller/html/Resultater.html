@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultater</title>
+    <link rel="icon" href="../assets/ErikstadKommuneLogo.png">
+    <link rel="stylesheet" href="../css/Resultater.css">
+    <link rel="stylesheet" href="../js/Resultater.js">
+    <link rel="stylesheet" href="../html/Resultater.html">
+</head>
+
+<body>
+
+
+    <header class="site-header">
+        <div class="header-container">
+            <h1 class="site-title">KOMMUNEVALG 2025 <br> Erikstad Kommune</h1>
+            <img id="Ulv" src="../assets/ErikstadKommuneLogo.png" alt="Logo" class="logo">
+            <nav class="nav-menu">
+                <a href="Login.html">Hjemmeside</a>
+                <a href="Resultater.html">Resultater</a>
+                <a href="Partier.html">Partier</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <br> <br> <br> <br> <br> <br>
+
+
+    <head>
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Stemmeteller</title>
+            <link rel="stylesheet" href="styles.css">
+            <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        </head>
+        <body>
+            <div class="container">
+                <p id="brukerinfo" style="margin-bottom: 10px; font-weight: bold;"></p>
+                <h2>Stem på ditt parti</h2>
+                <label for="parti">Velg parti:</label>
+                <select id="parti">
+                    <option value="Ap">Arbeiderpartiet</option>
+                    <option value="H">Høyre</option>
+                    <option value="Sp">Senterpartiet</option>
+                    <option value="FrP">Fremskrittspartiet</option>
+                    <option value="SV">Sosialistisk Venstreparti</option>
+                </select>
+                <button onclick="stemme()">Stem</button>
+                <p id="melding"></p>
+                <div class="resultat" id="resultat"></div>
+                <canvas id="stemmegraf"></canvas>
+            </div>
+            <script src="../js/Resultater.js"></script>
+        </body>
+        </html>
+        
+
+        <p id="brukerinfo"></p>
+
+
+
+
+
+
+
+        <footer class="site-footer">
+            <p>© 2025 Erikstad Kommune | All Rights Reserved</p>
+            <nav class="footer-links">
+                <a href="https://www.norden.org/en/info-norden/right-vote-norway">Privacy Policy</a>
+                <a href="https://www.regjeringen.no/en/contact/id224637/">Contact</a>
+                <a href="https://www.valg.no/en/elections2/elections-in-norway/">Election Info</a>
+            </nav>
+            <p class="disclaimer">Valgresultatene oppdateres live og hentet fra offisielle data.</p>
+        </footer>
+
+
+    </body>
+
+</html>
